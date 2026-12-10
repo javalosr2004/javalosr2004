@@ -1,6 +1,3 @@
-# Jesus' Github
+Welp.
 
-### Hi, welcome to my cave.
-
-## Exec @ Hack4Impact
 
